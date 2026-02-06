@@ -1,0 +1,166 @@
+Great question 👍 — now we move from **permutations** (order matters) to **combinations** (order doesn’t matter).
+The problem: generate all possible **k-element subsets** of an `n`-element set. This is the classical **“n choose k”** combinatorial algorithm.
+
+---
+
+# 🔢 Mathematical Reminder
+
+* The number of combinations of `n` elements taken `k` at a time is:
+
+$$
+C(n, k) = \binom{n}{k} = \frac{n!}{k!(n-k)!}
+$$
+
+* Example: `n=4`, `k=2` → {AB, AC, AD, BC, BD, CD} (6 combinations).
+
+---
+
+# 1. **Recursive Backtracking (Include / Exclude)**
+
+At each step, decide **include or exclude** the current element.
+
+```c
+#include <stdio.h>
+
+void combineUtil(int arr[], int n, int k, int index, int data[], int i) {
+    if (index == k) {
+        for (int j = 0; j < k; j++)
+            printf("%d ", data[j]);
+        printf("\n");
+        return;
+    }
+    if (i >= n) return;
+
+    // Include current element
+    data[index] = arr[i];
+    combineUtil(arr, n, k, index+1, data, i+1);
+
+    // Exclude current element
+    combineUtil(arr, n, k, index, data, i+1);
+}
+
+void combine(int arr[], int n, int k) {
+    int data[k];
+    combineUtil(arr, n, k, 0, data, 0);
+}
+
+int main() {
+    int arr[] = {1, 2, 3, 4};
+    int n = 4, k = 2;
+    combine(arr, n, k);
+    return 0;
+}
+```
+
+Output:
+
+```
+1 2
+1 3
+1 4
+2 3
+2 4
+3 4
+```
+
+---
+
+# 2. **Lexicographic Iterative Method (Binary Mask)**
+
+Represent each combination as a binary string of length `n` with `k` ones.
+
+Example for `n=4, k=2`:
+
+```
+1100 → {1,2}
+1010 → {1,3}
+1001 → {1,4}
+0110 → {2,3}
+0101 → {2,4}
+0011 → {3,4}
+```
+
+C implementation:
+
+```c
+#include <stdio.h>
+
+void printCombination(int arr[], int n, int k) {
+    int mask[k];
+    for (int i = 0; i < k; i++) mask[i] = i;
+
+    while (1) {
+        // Print current combination
+        for (int i = 0; i < k; i++)
+            printf("%d ", arr[mask[i]]);
+        printf("\n");
+
+        // Generate next
+        int i = k - 1;
+        while (i >= 0 && mask[i] == n - k + i) i--;
+        if (i < 0) break;
+
+        mask[i]++;
+        for (int j = i+1; j < k; j++)
+            mask[j] = mask[j-1] + 1;
+    }
+}
+
+int main() {
+    int arr[] = {1,2,3,4};
+    int n = 4, k = 2;
+    printCombination(arr, n, k);
+    return 0;
+}
+```
+
+---
+
+# 3. **Recursive Index Choice**
+
+Another recursive approach is to build the combination incrementally using indices:
+
+```c
+#include <stdio.h>
+
+void combination(int n, int k, int start, int chosen[], int depth) {
+    if (depth == k) {
+        for (int i = 0; i < k; i++) printf("%d ", chosen[i]);
+        printf("\n");
+        return;
+    }
+    for (int i = start; i <= n - (k - depth); i++) {
+        chosen[depth] = i + 1;
+        combination(n, k, i+1, chosen, depth+1);
+    }
+}
+
+int main() {
+    int n = 4, k = 2;
+    int chosen[10];
+    combination(n, k, 0, chosen, 0);
+    return 0;
+}
+```
+
+---
+
+# ⚖️ Comparison of Methods
+
+| Method                       | Combinatorial view                                | Advantage                            |
+| ---------------------------- | ------------------------------------------------- | ------------------------------------ |
+| Backtracking include/exclude | Binary decision tree (each element chosen or not) | Conceptually simple                  |
+| Iterative mask/index method  | Lex order traversal of $\binom{n}{k}$ subsets     | Good for ordered generation          |
+| Recursive index choice       | Directly builds valid subsets                     | Efficient, avoids “exclude branches” |
+
+---
+
+👉 So:
+
+* For **teaching/explaining**: backtracking is simplest.
+* For **ordered generation**: lexicographic mask/index is best.
+* For **efficiency**: recursive index choice avoids wasted recursion.
+
+---
+
+Would you like me to also show how to **generate all combinations in Gray code order** (so each successive combination differs by only one element)? That’s another beautiful combinatorial algorithm.

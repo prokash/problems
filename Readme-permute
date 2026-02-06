@@ -1,0 +1,106 @@
+Perfect — let’s walk through the **explanations of the three permutation algorithms** I showed you in C.
+
+---
+
+# 1. **Recursive Backtracking (Swap Method)**
+
+### Idea:
+
+* Fix one position at a time, and generate permutations of the remaining part.
+* Swap characters to “try” each possibility, recurse, and then **backtrack** (swap back).
+
+### Example with `"ABC"`:
+
+1. Start at index `0`:
+
+   * Swap `A` with `A` → `"ABC"`. Recurse on `"BC"`.
+   * Swap `A` with `B` → `"BAC"`. Recurse on `"AC"`.
+   * Swap `A` with `C` → `"CBA"`. Recurse on `"BA"`.
+
+2. Each recursive call continues fixing the next index until the end.
+
+👉 This explores the full permutation tree:
+
+```
+ABC → ABC, ACB
+BAC → BAC, BCA
+CBA → CBA, CAB
+```
+
+---
+
+# 2. **Iterative Lexicographic Order (`next_permutation` approach)**
+
+### Idea:
+
+Generate permutations in **sorted order** by repeatedly finding the “next” permutation in dictionary order.
+
+Algorithm steps:
+
+1. Start with sorted array (`ABC`).
+2. To get next:
+
+   * Find the **rightmost position i** where `str[i] < str[i+1]`.
+   * Find the **smallest character greater than str\[i]** to the right of `i`.
+   * Swap them.
+   * Reverse the substring after `i`.
+
+### Example:
+
+* Start: `ABC`
+* Step 1: find i=1 (`B < C`). Swap `B` and `C` → `ACB`.
+* Step 2: `ACB`, find i=0 (`A < C`). Swap `A` and `B` → `BAC`. Reverse suffix → `BAC`.
+* Continue until no `i` exists (descending order → last permutation).
+
+👉 Produces in order:
+
+```
+ABC, ACB, BAC, BCA, CAB, CBA
+```
+
+---
+
+# 3. **Heap’s Algorithm**
+
+### Idea:
+
+* Efficient way to generate all permutations using **swaps**.
+* Works by reducing the problem size by 1, permuting the smaller array, then swapping.
+
+Algorithm:
+
+1. If `size == 1`, print the array.
+2. Otherwise:
+
+   * Recursively permute the first `size-1` elements.
+   * Then swap one element depending on whether `size` is **odd or even**.
+   * Repeat until all arrangements are covered.
+
+### Example with `ABC`:
+
+* Call with size=3.
+* First permute size=2 → generates `"ABC"`, `"BAC"`.
+* Swap last element with first (odd case) → `"CBA"`.
+* Permute size=2 again → `"CBA"`, `"BCA"`.
+* Swap last element with second (even case) → `"ACB"`.
+* Permute size=2 → `"ACB"`, `"CAB"`.
+
+👉 Output covers all 6 permutations.
+
+---
+
+# ⚖️ Comparison
+
+| Algorithm                         | Order of Output                       | Simplicity           | Efficiency |
+| --------------------------------- | ------------------------------------- | -------------------- | ---------- |
+| Recursive Swap                    | Any order (depends on recursion path) | Very simple          | O(n·n!)    |
+| Lexicographic (next\_permutation) | Sorted (dictionary order)             | Slightly tricky      | O(n·n!)    |
+| Heap’s Algorithm                  | No guaranteed order                   | Very efficient swaps | O(n·n!)    |
+
+---
+
+📌 All three generate **n! permutations** (that’s unavoidable). The main difference is in **output order** and **implementation style**.
+
+---
+
+Do you want me to also **draw the recursion tree** for the swap method so you can *see* how the backtracking explores permutations?

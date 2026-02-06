@@ -1,0 +1,3 @@
+/home/prokash/fromMac/CLionProjects/Problems/cmake-build-debug/CMakeFiles/Problems.dir
+/home/prokash/fromMac/CLionProjects/Problems/cmake-build-debug/CMakeFiles/edit_cache.dir
+/home/prokash/fromMac/CLionProjects/Problems/cmake-build-debug/CMakeFiles/rebuild_cache.dir
