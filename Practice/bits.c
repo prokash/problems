@@ -6,10 +6,12 @@
 //  Copyright © 2019 Prokash Sinha. All rights reserved.
 //
 #include <stdio.h>
+
 #include "bits.h"
 
 /*
 get rightmost set bit,
+<<<<<<< HEAD
 */
 
 void getrightmostsetbit (int x) {
@@ -41,6 +43,21 @@ int countSetBits(int n) {
     x = n;
     x -= x & -x ; // rhs is rightmost set bit
    }
+
+/*
+x & -x
+// or
+x & (~x + 1)
+*/
+
+
+/*
+ unset rightmost set bit,
+ 
+ x &= x - 1
+ // or
+ x -= x & -x  // rhs is rightmost set bit
+ */
 
 
 // worst case = O(n). Avg = O(n)
@@ -197,15 +214,26 @@ int towsComplementWithout_OPS()
 
 int countmaxsetbits ( int n)
 {
-    int max =0;
+
+    int max =0, curmax =0;
     
-    while ( n ) {
+    while ( n ){
+        
         if ( n & 1){
-            max++;
+            curmax ++;
+            
+        }else {
+            if (curmax > max){
+                max = curmax;
+                curmax = 0;
+            }
         }
         n = n >> 1;
+        
     }
-
+    if (curmax > max){
+        max = curmax;
+    }
     return max;
 }
 

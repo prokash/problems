@@ -8,7 +8,11 @@
 
 #include "BST.hpp"
 
+<<<<<<< HEAD
  #define ACTIVE
+=======
+// #define ACTIVE
+>>>>>>> 223edb7d4b9b1953ef2257c1f5e699f5b3e64313
 #ifdef ACTIVE
 using std:: ;
 

@@ -21,6 +21,7 @@ InitQ( int Q[], int size)
 }
 
 bool
+
 EmptyQ(int len)
 {
     return ( len == 0 ? 1 : 0);
