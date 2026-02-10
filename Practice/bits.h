@@ -13,4 +13,6 @@ int countBitsOptimize2 ( int K );
 int twoscomplement ( int K );
 void main_countmaxsetbits ();
 
+void bits_main();
+
 #endif //BITS_H

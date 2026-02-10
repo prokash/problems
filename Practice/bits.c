@@ -5,25 +5,42 @@
 //  Created by Prokash Sinha on 11/28/19.
 //  Copyright © 2019 Prokash Sinha. All rights reserved.
 //
-
+#include <stdio.h>
 #include "bits.h"
 
 /*
 get rightmost set bit,
-
-x & -x
-// or
-x & (~x + 1)
 */
 
+void getrightmostsetbit (int x) {
 
+   int rightmostbit =  x & ~x ;
+
+}
 /*
- unset rightmost set bit,
- 
- x &= x - 1
- // or
- x -= x & -x  // rhs is rightmost set bit
- */
+*How it works:
+The expression n & (n - 1) flips the least significant set
+bit to 0. If $n = 12$ (1100), then $n-1 = 11$ (1011).
+Performing an AND results in 1000 (8).
+One bit is "counted" and removed in each step.
+*/
+int countSetBits(int n) {
+    int count = 0;
+    while (n > 0) {
+        n &= (n - 1); // Clears the rightmost set bit
+        count++;
+    }
+    return count;
+}
+
+
+ void unset_rightmost_set_bit(int n) {
+    int x = n;
+    x &= x - 1;
+    // or
+    x = n;
+    x -= x & -x ; // rhs is rightmost set bit
+   }
 
 
 // worst case = O(n). Avg = O(n)
@@ -180,25 +197,15 @@ int towsComplementWithout_OPS()
 
 int countmaxsetbits ( int n)
 {
-    int max =0, curmax =0;
+    int max =0;
     
-    while ( n ){
-        
+    while ( n ) {
         if ( n & 1){
-            curmax ++;
-            
-        }else {
-            if (curmax > max){
-                max = curmax;
-                curmax = 0;
-            }
+            max++;
         }
         n = n >> 1;
-        
     }
-    if (curmax > max){
-        max = curmax;
-    }
+
     return max;
 }
 
@@ -207,4 +214,39 @@ void main_countmaxsetbits ()
     printf( "n = %d, bits = %d\n", 222, countmaxsetbits(222) );
     printf( "n = %d, bits = %d\n", 15, countmaxsetbits(15) );
     printf( "n = %d, bits = %d\n", 13, countmaxsetbits(13) );
+}
+
+
+
+
+
+#include <stdio.h>
+#include <limits.h> // for CHAR_BIT
+//- Understand this
+void print_bits(int n) {
+    // Determine the number of bits in an int
+    int num_bits = sizeof(int) * CHAR_BIT;
+
+    for (int i = num_bits - 1; i >= 0; i--) {
+        // Shift '1' to the i-th position and use bitwise AND
+        int bit = (n >> i) & 1;
+        printf("%d", bit);
+
+        // Optional: add a space every 8 bits for readability
+        if (i % 8 == 0) printf(" ");
+    }
+    printf("\n");
+}
+
+int printbit_main() {
+    int value = 40000;
+    printf("Bit pattern for %d: ", value);
+    print_bits(value);
+    return 0;
+}
+
+void bits_main() {
+    printf(" ... main_bits ...\n");
+
+    printbit_main();
 }
