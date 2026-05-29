@@ -3,14 +3,66 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 55;
+	objectVersion = 70;
 	objects = {
 
 /* Begin PBXBuildFile section */
-		D05E9ECC282483B700F1355E /* main.cpp in Sources */ = {isa = PBXBuildFile; fileRef = D05E9ECB282483B700F1355E /* main.cpp */; };
+		D00F8FAC2A8ACD55005934AC /* lIstUnionIntersection.c in Sources */ = {isa = PBXBuildFile; fileRef = D00F8FAB2A8ACD55005934AC /* lIstUnionIntersection.c */; };
+		D00F90892A95793B005934AC /* ChkAlternateBitSet.cpp in Sources */ = {isa = PBXBuildFile; fileRef = D00F90872A95793B005934AC /* ChkAlternateBitSet.cpp */; };
+		D042D74B283703E20037EC33 /* search.c in Sources */ = {isa = PBXBuildFile; fileRef = D042D74A283703E20037EC33 /* search.c */; };
+		D042D74E28382EF50037EC33 /* OrderStats.c in Sources */ = {isa = PBXBuildFile; fileRef = D042D74D28382EF50037EC33 /* OrderStats.c */; };
+		D05E9F56282483EA00F1355E /* DP.cpp in Sources */ = {isa = PBXBuildFile; fileRef = D05E9ED4282483E900F1355E /* DP.cpp */; };
+		D05E9F57282483EA00F1355E /* procs.c in Sources */ = {isa = PBXBuildFile; fileRef = D05E9ED6282483E900F1355E /* procs.c */; };
+		D05E9F58282483EA00F1355E /* quickselect.c in Sources */ = {isa = PBXBuildFile; fileRef = D05E9ED7282483E900F1355E /* quickselect.c */; };
+		D05E9F5B282483EA00F1355E /* queens.c in Sources */ = {isa = PBXBuildFile; fileRef = D05E9EDA282483E900F1355E /* queens.c */; };
+		D05E9F5C282483EA00F1355E /* eggs.cpp in Sources */ = {isa = PBXBuildFile; fileRef = D05E9EDB282483E900F1355E /* eggs.cpp */; };
+		D05E9F5E282483EA00F1355E /* listsum.c in Sources */ = {isa = PBXBuildFile; fileRef = D05E9EE4282483E900F1355E /* listsum.c */; };
+		D05E9F5F282483EA00F1355E /* trie.c in Sources */ = {isa = PBXBuildFile; fileRef = D05E9EE6282483E900F1355E /* trie.c */; };
+		D05E9F60282483EA00F1355E /* HashAlgo.cpp in Sources */ = {isa = PBXBuildFile; fileRef = D05E9EE8282483E900F1355E /* HashAlgo.cpp */; };
+		D05E9F62282483EA00F1355E /* duplicates.c in Sources */ = {isa = PBXBuildFile; fileRef = D05E9EEB282483E900F1355E /* duplicates.c */; };
+		D05E9F63282483EA00F1355E /* Algos.c in Sources */ = {isa = PBXBuildFile; fileRef = D05E9EEC282483E900F1355E /* Algos.c */; };
+		D05E9F64282483EA00F1355E /* sockets.c in Sources */ = {isa = PBXBuildFile; fileRef = D05E9EED282483E900F1355E /* sockets.c */; };
+		D05E9F67282483EA00F1355E /* DP.c in Sources */ = {isa = PBXBuildFile; fileRef = D05E9EF4282483E900F1355E /* DP.c */; };
+		D05E9F68282483EA00F1355E /* stack.c in Sources */ = {isa = PBXBuildFile; fileRef = D05E9EF7282483E900F1355E /* stack.c */; };
+		D05E9F69282483EA00F1355E /* ArrayMuli.c in Sources */ = {isa = PBXBuildFile; fileRef = D05E9EF9282483E900F1355E /* ArrayMuli.c */; };
+		D05E9F6A282483EA00F1355E /* dlinklist.c in Sources */ = {isa = PBXBuildFile; fileRef = D05E9EFB282483E900F1355E /* dlinklist.c */; };
+		D05E9F6D282483EA00F1355E /* BST.cpp in Sources */ = {isa = PBXBuildFile; fileRef = D05E9EFF282483E900F1355E /* BST.cpp */; };
+		D05E9F6E282483EA00F1355E /* recursion.c in Sources */ = {isa = PBXBuildFile; fileRef = D05E9F00282483E900F1355E /* recursion.c */; };
+		D05E9F70282483EA00F1355E /* main copy.c in Sources */ = {isa = PBXBuildFile; fileRef = D05E9F05282483E900F1355E /* main copy.c */; };
+		D05E9F71282483EA00F1355E /* ArrayQ.c in Sources */ = {isa = PBXBuildFile; fileRef = D05E9F07282483E900F1355E /* ArrayQ.c */; };
+		D05E9F72282483EA00F1355E /* main.c in Sources */ = {isa = PBXBuildFile; fileRef = D05E9F08282483E900F1355E /* main.c */; };
+		D05E9F74282483EA00F1355E /* Array.c in Sources */ = {isa = PBXBuildFile; fileRef = D05E9F12282483E900F1355E /* Array.c */; };
+		D05E9F75282483EA00F1355E /* hash.c in Sources */ = {isa = PBXBuildFile; fileRef = D05E9F13282483E900F1355E /* hash.c */; };
+		D05E9F77282483EA00F1355E /* treeCompute.c in Sources */ = {isa = PBXBuildFile; fileRef = D05E9F16282483E900F1355E /* treeCompute.c */; };
+		D05E9F78282483EA00F1355E /* Hash_map.cpp in Sources */ = {isa = PBXBuildFile; fileRef = D05E9F17282483E900F1355E /* Hash_map.cpp */; };
+		D05E9F79282483EA00F1355E /* list.c in Sources */ = {isa = PBXBuildFile; fileRef = D05E9F19282483E900F1355E /* list.c */; };
+		D05E9F7C282483EA00F1355E /* binary.c in Sources */ = {isa = PBXBuildFile; fileRef = D05E9F22282483E900F1355E /* binary.c */; };
+		D05E9F7E282483EA00F1355E /* bits.c in Sources */ = {isa = PBXBuildFile; fileRef = D05E9F24282483E900F1355E /* bits.c */; };
+		D05E9F80282483EA00F1355E /* MiniMax.c in Sources */ = {isa = PBXBuildFile; fileRef = D05E9F26282483E900F1355E /* MiniMax.c */; };
+		D05E9F81282483EA00F1355E /* tree.c in Sources */ = {isa = PBXBuildFile; fileRef = D05E9F28282483E900F1355E /* tree.c */; };
+		D05E9F83282483EA00F1355E /* dynamicprogramming.c in Sources */ = {isa = PBXBuildFile; fileRef = D05E9F2B282483EA00F1355E /* dynamicprogramming.c */; };
+		D05E9F85282483EA00F1355E /* string.c in Sources */ = {isa = PBXBuildFile; fileRef = D05E9F30282483EA00F1355E /* string.c */; };
+		D05E9F86282483EA00F1355E /* univaltree.c in Sources */ = {isa = PBXBuildFile; fileRef = D05E9F31282483EA00F1355E /* univaltree.c */; };
+		D05E9F89282483EA00F1355E /* P-NP.c in Sources */ = {isa = PBXBuildFile; fileRef = D05E9F38282483EA00F1355E /* P-NP.c */; };
+		D05E9F8B282483EA00F1355E /* puzzle.c in Sources */ = {isa = PBXBuildFile; fileRef = D05E9F3B282483EA00F1355E /* puzzle.c */; };
+		D05E9F8C282483EA00F1355E /* sort.c in Sources */ = {isa = PBXBuildFile; fileRef = D05E9F40282483EA00F1355E /* sort.c */; };
+		D05E9F8F282483EA00F1355E /* sortArray.c in Sources */ = {isa = PBXBuildFile; fileRef = D05E9F45282483EA00F1355E /* sortArray.c */; };
+		D05E9F92282483EA00F1355E /* palindrom.c in Sources */ = {isa = PBXBuildFile; fileRef = D05E9F4C282483EA00F1355E /* palindrom.c */; };
+		D05E9F97282483EA00F1355E /* memtracker.c in Sources */ = {isa = PBXBuildFile; fileRef = D05E9F55282483EA00F1355E /* memtracker.c */; };
+		D0DCF1C22FC89C1600A0E4C2 /* GraphADT.c in Sources */ = {isa = PBXBuildFile; fileRef = D0DCF1C12FC89C1100A0E4C2 /* GraphADT.c */; };
+		D0DCF1C72FC90AFE00A0E4C2 /* Queue.c in Sources */ = {isa = PBXBuildFile; fileRef = D0DCF1C62FC90AFB00A0E4C2 /* Queue.c */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXCopyFilesBuildPhase section */
+		D042D7B02F6B38610081F1BF /* CopyFiles */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = /usr/share/man/man1/;
+			dstSubfolderSpec = 0;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 1;
+		};
 		D05E9EC6282483B700F1355E /* CopyFiles */ = {
 			isa = PBXCopyFilesBuildPhase;
 			buildActionMask = 2147483647;
@@ -23,11 +75,109 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
+		D00F8FAA2A8ACD55005934AC /* lIstUnionIntersection.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = lIstUnionIntersection.h; sourceTree = "<group>"; };
+		D00F8FAB2A8ACD55005934AC /* lIstUnionIntersection.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = lIstUnionIntersection.c; sourceTree = "<group>"; };
+		D00F90872A95793B005934AC /* ChkAlternateBitSet.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = ChkAlternateBitSet.cpp; sourceTree = "<group>"; };
+		D00F90882A95793B005934AC /* ChkAlternateBitSet.hpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.h; path = ChkAlternateBitSet.hpp; sourceTree = "<group>"; };
+		D042D749283703E20037EC33 /* search.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = search.h; sourceTree = "<group>"; };
+		D042D74A283703E20037EC33 /* search.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = search.c; sourceTree = "<group>"; };
+		D042D74C28382EF50037EC33 /* OrderStats.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = OrderStats.h; sourceTree = "<group>"; };
+		D042D74D28382EF50037EC33 /* OrderStats.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = OrderStats.c; sourceTree = "<group>"; };
+		D042D7B22F6B38610081F1BF /* MultiInherit */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = MultiInherit; sourceTree = BUILT_PRODUCTS_DIR; };
 		D05E9EC8282483B700F1355E /* Practices */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = Practices; sourceTree = BUILT_PRODUCTS_DIR; };
-		D05E9ECB282483B700F1355E /* main.cpp */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.cpp; path = main.cpp; sourceTree = "<group>"; };
+		D05E9ED2282483E900F1355E /* Arrays.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = Arrays.h; path = ../../Practice/Arrays.h; sourceTree = "<group>"; };
+		D05E9ED3282483E900F1355E /* quickselect.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = quickselect.h; path = ../../Practice/quickselect.h; sourceTree = "<group>"; };
+		D05E9ED4282483E900F1355E /* DP.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = DP.cpp; path = ../../Practice/DP.cpp; sourceTree = "<group>"; };
+		D05E9ED6282483E900F1355E /* procs.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = procs.c; path = ../../Practice/procs.c; sourceTree = "<group>"; };
+		D05E9ED7282483E900F1355E /* quickselect.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = quickselect.c; path = ../../Practice/quickselect.c; sourceTree = "<group>"; };
+		D05E9EDA282483E900F1355E /* queens.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = queens.c; path = ../../Practice/queens.c; sourceTree = "<group>"; };
+		D05E9EDB282483E900F1355E /* eggs.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = eggs.cpp; path = ../../Practice/eggs.cpp; sourceTree = "<group>"; };
+		D05E9EDC282483E900F1355E /* DP.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; name = DP.hpp; path = ../../Practice/DP.hpp; sourceTree = "<group>"; };
+		D05E9EDD282483E900F1355E /* dlinklist.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = dlinklist.h; path = ../../Practice/dlinklist.h; sourceTree = "<group>"; };
+		D05E9EDE282483E900F1355E /* sortArray.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = sortArray.h; path = ../../Practice/sortArray.h; sourceTree = "<group>"; };
+		D05E9EDF282483E900F1355E /* stack.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = stack.h; path = ../../Practice/stack.h; sourceTree = "<group>"; };
+		D05E9EE2282483E900F1355E /* listsum.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = listsum.h; path = ../../Practice/listsum.h; sourceTree = "<group>"; };
+		D05E9EE3282483E900F1355E /* string.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = string.h; path = ../../Practice/string.h; sourceTree = "<group>"; };
+		D05E9EE4282483E900F1355E /* listsum.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = listsum.c; path = ../../Practice/listsum.c; sourceTree = "<group>"; };
+		D05E9EE5282483E900F1355E /* ArrayQ.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = ArrayQ.h; path = ../../Practice/ArrayQ.h; sourceTree = "<group>"; };
+		D05E9EE6282483E900F1355E /* trie.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = trie.c; path = ../../Practice/trie.c; sourceTree = "<group>"; };
+		D05E9EE8282483E900F1355E /* HashAlgo.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = HashAlgo.cpp; path = ../../Practice/HashAlgo.cpp; sourceTree = "<group>"; };
+		D05E9EEA282483E900F1355E /* Array.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = Array.h; path = ../../Practice/Array.h; sourceTree = "<group>"; };
+		D05E9EEB282483E900F1355E /* duplicates.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = duplicates.c; path = ../../Practice/duplicates.c; sourceTree = "<group>"; };
+		D05E9EEC282483E900F1355E /* Algos.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = Algos.c; path = ../../Practice/Algos.c; sourceTree = "<group>"; };
+		D05E9EED282483E900F1355E /* sockets.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = sockets.c; path = ../../Practice/sockets.c; sourceTree = "<group>"; };
+		D05E9EEE282483E900F1355E /* DP.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = DP.h; path = ../../Practice/DP.h; sourceTree = "<group>"; };
+		D05E9EF3282483E900F1355E /* recursion.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = recursion.h; path = ../../Practice/recursion.h; sourceTree = "<group>"; };
+		D05E9EF4282483E900F1355E /* DP.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = DP.c; path = ../../Practice/DP.c; sourceTree = "<group>"; };
+		D05E9EF5282483E900F1355E /* Algos.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = Algos.h; path = ../../Practice/Algos.h; sourceTree = "<group>"; };
+		D05E9EF7282483E900F1355E /* stack.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = stack.c; path = ../../Practice/stack.c; sourceTree = "<group>"; };
+		D05E9EF9282483E900F1355E /* ArrayMuli.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = ArrayMuli.c; path = ../../Practice/ArrayMuli.c; sourceTree = "<group>"; };
+		D05E9EFA282483E900F1355E /* Hash_map.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; name = Hash_map.hpp; path = ../../Practice/Hash_map.hpp; sourceTree = "<group>"; };
+		D05E9EFB282483E900F1355E /* dlinklist.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = dlinklist.c; path = ../../Practice/dlinklist.c; sourceTree = "<group>"; };
+		D05E9EFE282483E900F1355E /* ArrayMuli.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = ArrayMuli.h; path = ../../Practice/ArrayMuli.h; sourceTree = "<group>"; };
+		D05E9EFF282483E900F1355E /* BST.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = BST.cpp; path = ../../Practice/BST.cpp; sourceTree = "<group>"; };
+		D05E9F00282483E900F1355E /* recursion.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = recursion.c; path = ../../Practice/recursion.c; sourceTree = "<group>"; };
+		D05E9F03282483E900F1355E /* trie.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = trie.h; path = ../../Practice/trie.h; sourceTree = "<group>"; };
+		D05E9F05282483E900F1355E /* main copy.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = "main copy.c"; path = "../../Practice/main copy.c"; sourceTree = "<group>"; };
+		D05E9F06282483E900F1355E /* sort.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = sort.h; path = ../../Practice/sort.h; sourceTree = "<group>"; };
+		D05E9F07282483E900F1355E /* ArrayQ.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = ArrayQ.c; path = ../../Practice/ArrayQ.c; sourceTree = "<group>"; };
+		D05E9F08282483E900F1355E /* main.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = main.c; path = ../../Practice/main.c; sourceTree = "<group>"; };
+		D05E9F09282483E900F1355E /* puzzle.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = puzzle.h; path = ../../Practice/puzzle.h; sourceTree = "<group>"; };
+		D05E9F0B282483E900F1355E /* P-NP.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = "P-NP.h"; path = "../../Practice/P-NP.h"; sourceTree = "<group>"; };
+		D05E9F10282483E900F1355E /* univaltree.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = univaltree.h; path = ../../Practice/univaltree.h; sourceTree = "<group>"; };
+		D05E9F12282483E900F1355E /* Array.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = Array.c; path = ../../Practice/Array.c; sourceTree = "<group>"; };
+		D05E9F13282483E900F1355E /* hash.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = hash.c; path = ../../Practice/hash.c; sourceTree = "<group>"; };
+		D05E9F14282483E900F1355E /* dynamicprogramming.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = dynamicprogramming.h; path = ../../Practice/dynamicprogramming.h; sourceTree = "<group>"; };
+		D05E9F16282483E900F1355E /* treeCompute.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = treeCompute.c; path = ../../Practice/treeCompute.c; sourceTree = "<group>"; };
+		D05E9F17282483E900F1355E /* Hash_map.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; name = Hash_map.cpp; path = ../../Practice/Hash_map.cpp; sourceTree = "<group>"; };
+		D05E9F19282483E900F1355E /* list.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = list.c; path = ../../Practice/list.c; sourceTree = "<group>"; };
+		D05E9F1A282483E900F1355E /* memtracker.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = memtracker.h; path = ../../Practice/memtracker.h; sourceTree = "<group>"; };
+		D05E9F21282483E900F1355E /* eggs.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; name = eggs.hpp; path = ../../Practice/eggs.hpp; sourceTree = "<group>"; };
+		D05E9F22282483E900F1355E /* binary.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = binary.c; path = ../../Practice/binary.c; sourceTree = "<group>"; };
+		D05E9F24282483E900F1355E /* bits.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = bits.c; path = ../../Practice/bits.c; sourceTree = "<group>"; };
+		D05E9F26282483E900F1355E /* MiniMax.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = MiniMax.c; path = ../../Practice/MiniMax.c; sourceTree = "<group>"; };
+		D05E9F27282483E900F1355E /* queens.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = queens.h; path = ../../Practice/queens.h; sourceTree = "<group>"; };
+		D05E9F28282483E900F1355E /* tree.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = tree.c; path = ../../Practice/tree.c; sourceTree = "<group>"; };
+		D05E9F2A282483E900F1355E /* HashAlgo.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = HashAlgo.h; path = ../../Practice/HashAlgo.h; sourceTree = "<group>"; };
+		D05E9F2B282483EA00F1355E /* dynamicprogramming.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = dynamicprogramming.c; path = ../../Practice/dynamicprogramming.c; sourceTree = "<group>"; };
+		D05E9F2C282483EA00F1355E /* sockets.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = sockets.h; path = ../../Practice/sockets.h; sourceTree = "<group>"; };
+		D05E9F2E282483EA00F1355E /* palindrom.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = palindrom.h; path = ../../Practice/palindrom.h; sourceTree = "<group>"; };
+		D05E9F2F282483EA00F1355E /* bits.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = bits.h; path = ../../Practice/bits.h; sourceTree = "<group>"; };
+		D05E9F30282483EA00F1355E /* string.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = string.c; path = ../../Practice/string.c; sourceTree = "<group>"; };
+		D05E9F31282483EA00F1355E /* univaltree.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = univaltree.c; path = ../../Practice/univaltree.c; sourceTree = "<group>"; };
+		D05E9F36282483EA00F1355E /* tree.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = tree.h; path = ../../Practice/tree.h; sourceTree = "<group>"; };
+		D05E9F38282483EA00F1355E /* P-NP.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = "P-NP.c"; path = "../../Practice/P-NP.c"; sourceTree = "<group>"; };
+		D05E9F39282483EA00F1355E /* list.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = list.h; path = ../../Practice/list.h; sourceTree = "<group>"; };
+		D05E9F3B282483EA00F1355E /* puzzle.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = puzzle.c; path = ../../Practice/puzzle.c; sourceTree = "<group>"; };
+		D05E9F3E282483EA00F1355E /* duplicates.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = duplicates.h; path = ../../Practice/duplicates.h; sourceTree = "<group>"; };
+		D05E9F40282483EA00F1355E /* sort.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = sort.c; path = ../../Practice/sort.c; sourceTree = "<group>"; };
+		D05E9F43282483EA00F1355E /* MiniMax.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = MiniMax.h; path = ../../Practice/MiniMax.h; sourceTree = "<group>"; };
+		D05E9F45282483EA00F1355E /* sortArray.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = sortArray.c; path = ../../Practice/sortArray.c; sourceTree = "<group>"; };
+		D05E9F46282483EA00F1355E /* treeCompute.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = treeCompute.h; path = ../../Practice/treeCompute.h; sourceTree = "<group>"; };
+		D05E9F48282483EA00F1355E /* binary.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = binary.h; path = ../../Practice/binary.h; sourceTree = "<group>"; };
+		D05E9F49282483EA00F1355E /* hash.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = hash.h; path = ../../Practice/hash.h; sourceTree = "<group>"; };
+		D05E9F4C282483EA00F1355E /* palindrom.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = palindrom.c; path = ../../Practice/palindrom.c; sourceTree = "<group>"; };
+		D05E9F50282483EA00F1355E /* procs.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = procs.h; path = ../../Practice/procs.h; sourceTree = "<group>"; };
+		D05E9F53282483EA00F1355E /* BST.hpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.h; name = BST.hpp; path = ../../Practice/BST.hpp; sourceTree = "<group>"; };
+		D05E9F55282483EA00F1355E /* memtracker.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = memtracker.c; path = ../../Practice/memtracker.c; sourceTree = "<group>"; };
+		D0DCF1C02FC89AA000A0E4C2 /* GraphADT.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = GraphADT.h; sourceTree = "<group>"; };
+		D0DCF1C12FC89C1100A0E4C2 /* GraphADT.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = GraphADT.c; sourceTree = "<group>"; };
+		D0DCF1C52FC90AE400A0E4C2 /* Queue.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Queue.h; sourceTree = "<group>"; };
+		D0DCF1C62FC90AFB00A0E4C2 /* Queue.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = Queue.c; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		D042D7B32F6B38610081F1BF /* MultiInherit */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = MultiInherit; sourceTree = "<group>"; };
+/* End PBXFileSystemSynchronizedRootGroup section */
+
 /* Begin PBXFrameworksBuildPhase section */
+		D042D7AF2F6B38610081F1BF /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		D05E9EC5282483B700F1355E /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
@@ -42,6 +192,7 @@
 			isa = PBXGroup;
 			children = (
 				D05E9ECA282483B700F1355E /* Practices */,
+				D042D7B32F6B38610081F1BF /* MultiInherit */,
 				D05E9EC9282483B700F1355E /* Products */,
 			);
 			sourceTree = "<group>";
@@ -50,6 +201,7 @@
 			isa = PBXGroup;
 			children = (
 				D05E9EC8282483B700F1355E /* Practices */,
+				D042D7B22F6B38610081F1BF /* MultiInherit */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -57,7 +209,93 @@
 		D05E9ECA282483B700F1355E /* Practices */ = {
 			isa = PBXGroup;
 			children = (
-				D05E9ECB282483B700F1355E /* main.cpp */,
+				D0DCF1C62FC90AFB00A0E4C2 /* Queue.c */,
+				D0DCF1C52FC90AE400A0E4C2 /* Queue.h */,
+				D05E9EEC282483E900F1355E /* Algos.c */,
+				D05E9EF5282483E900F1355E /* Algos.h */,
+				D05E9F12282483E900F1355E /* Array.c */,
+				D05E9EEA282483E900F1355E /* Array.h */,
+				D05E9EF9282483E900F1355E /* ArrayMuli.c */,
+				D05E9EFE282483E900F1355E /* ArrayMuli.h */,
+				D05E9F07282483E900F1355E /* ArrayQ.c */,
+				D05E9EE5282483E900F1355E /* ArrayQ.h */,
+				D05E9ED2282483E900F1355E /* Arrays.h */,
+				D05E9F22282483E900F1355E /* binary.c */,
+				D05E9F48282483EA00F1355E /* binary.h */,
+				D05E9F24282483E900F1355E /* bits.c */,
+				D00F90872A95793B005934AC /* ChkAlternateBitSet.cpp */,
+				D00F90882A95793B005934AC /* ChkAlternateBitSet.hpp */,
+				D05E9F2F282483EA00F1355E /* bits.h */,
+				D05E9EFF282483E900F1355E /* BST.cpp */,
+				D05E9F53282483EA00F1355E /* BST.hpp */,
+				D05E9EFB282483E900F1355E /* dlinklist.c */,
+				D05E9EDD282483E900F1355E /* dlinklist.h */,
+				D05E9EF4282483E900F1355E /* DP.c */,
+				D05E9ED4282483E900F1355E /* DP.cpp */,
+				D05E9EEE282483E900F1355E /* DP.h */,
+				D05E9EDC282483E900F1355E /* DP.hpp */,
+				D05E9EEB282483E900F1355E /* duplicates.c */,
+				D0DCF1C02FC89AA000A0E4C2 /* GraphADT.h */,
+				D0DCF1C12FC89C1100A0E4C2 /* GraphADT.c */,
+				D05E9F3E282483EA00F1355E /* duplicates.h */,
+				D05E9F2B282483EA00F1355E /* dynamicprogramming.c */,
+				D05E9F14282483E900F1355E /* dynamicprogramming.h */,
+				D05E9EDB282483E900F1355E /* eggs.cpp */,
+				D05E9F21282483E900F1355E /* eggs.hpp */,
+				D05E9F17282483E900F1355E /* Hash_map.cpp */,
+				D05E9EFA282483E900F1355E /* Hash_map.hpp */,
+				D05E9F13282483E900F1355E /* hash.c */,
+				D05E9F49282483EA00F1355E /* hash.h */,
+				D05E9EE8282483E900F1355E /* HashAlgo.cpp */,
+				D05E9F2A282483E900F1355E /* HashAlgo.h */,
+				D05E9F19282483E900F1355E /* list.c */,
+				D05E9F39282483EA00F1355E /* list.h */,
+				D05E9EE4282483E900F1355E /* listsum.c */,
+				D00F8FAA2A8ACD55005934AC /* lIstUnionIntersection.h */,
+				D00F8FAB2A8ACD55005934AC /* lIstUnionIntersection.c */,
+				D05E9EE2282483E900F1355E /* listsum.h */,
+				D05E9F05282483E900F1355E /* main copy.c */,
+				D05E9F08282483E900F1355E /* main.c */,
+				D05E9F55282483EA00F1355E /* memtracker.c */,
+				D05E9F1A282483E900F1355E /* memtracker.h */,
+				D05E9F26282483E900F1355E /* MiniMax.c */,
+				D05E9F43282483EA00F1355E /* MiniMax.h */,
+				D05E9F38282483EA00F1355E /* P-NP.c */,
+				D05E9F0B282483E900F1355E /* P-NP.h */,
+				D05E9F4C282483EA00F1355E /* palindrom.c */,
+				D05E9F2E282483EA00F1355E /* palindrom.h */,
+				D05E9ED6282483E900F1355E /* procs.c */,
+				D05E9F50282483EA00F1355E /* procs.h */,
+				D05E9F3B282483EA00F1355E /* puzzle.c */,
+				D05E9F09282483E900F1355E /* puzzle.h */,
+				D05E9EDA282483E900F1355E /* queens.c */,
+				D05E9F27282483E900F1355E /* queens.h */,
+				D05E9ED7282483E900F1355E /* quickselect.c */,
+				D05E9ED3282483E900F1355E /* quickselect.h */,
+				D05E9F00282483E900F1355E /* recursion.c */,
+				D05E9EF3282483E900F1355E /* recursion.h */,
+				D042D749283703E20037EC33 /* search.h */,
+				D042D74A283703E20037EC33 /* search.c */,
+				D05E9EED282483E900F1355E /* sockets.c */,
+				D05E9F2C282483EA00F1355E /* sockets.h */,
+				D05E9F40282483EA00F1355E /* sort.c */,
+				D05E9F06282483E900F1355E /* sort.h */,
+				D05E9F45282483EA00F1355E /* sortArray.c */,
+				D05E9EDE282483E900F1355E /* sortArray.h */,
+				D05E9EF7282483E900F1355E /* stack.c */,
+				D05E9EDF282483E900F1355E /* stack.h */,
+				D05E9F30282483EA00F1355E /* string.c */,
+				D05E9EE3282483E900F1355E /* string.h */,
+				D05E9F28282483E900F1355E /* tree.c */,
+				D05E9F36282483EA00F1355E /* tree.h */,
+				D05E9F16282483E900F1355E /* treeCompute.c */,
+				D05E9F46282483EA00F1355E /* treeCompute.h */,
+				D05E9EE6282483E900F1355E /* trie.c */,
+				D05E9F03282483E900F1355E /* trie.h */,
+				D05E9F31282483EA00F1355E /* univaltree.c */,
+				D05E9F10282483E900F1355E /* univaltree.h */,
+				D042D74C28382EF50037EC33 /* OrderStats.h */,
+				D042D74D28382EF50037EC33 /* OrderStats.c */,
 			);
 			path = Practices;
 			sourceTree = "<group>";
@@ -65,6 +303,28 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
+		D042D7B12F6B38610081F1BF /* MultiInherit */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D042D7B82F6B38610081F1BF /* Build configuration list for PBXNativeTarget "MultiInherit" */;
+			buildPhases = (
+				D042D7AE2F6B38610081F1BF /* Sources */,
+				D042D7AF2F6B38610081F1BF /* Frameworks */,
+				D042D7B02F6B38610081F1BF /* CopyFiles */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				D042D7B32F6B38610081F1BF /* MultiInherit */,
+			);
+			name = MultiInherit;
+			packageProductDependencies = (
+			);
+			productName = MultiInherit;
+			productReference = D042D7B22F6B38610081F1BF /* MultiInherit */;
+			productType = "com.apple.product-type.tool";
+		};
 		D05E9EC7282483B700F1355E /* Practices */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = D05E9ECF282483B700F1355E /* Build configuration list for PBXNativeTarget "Practices" */;
@@ -91,6 +351,10 @@
 				BuildIndependentTargetsInParallel = 1;
 				LastUpgradeCheck = 1330;
 				TargetAttributes = {
+					D042D7B12F6B38610081F1BF = {
+						CreatedOnToolsVersion = 26.3;
+						LastSwiftMigration = 2630;
+					};
 					D05E9EC7282483B700F1355E = {
 						CreatedOnToolsVersion = 13.3.1;
 					};
@@ -110,22 +374,110 @@
 			projectRoot = "";
 			targets = (
 				D05E9EC7282483B700F1355E /* Practices */,
+				D042D7B12F6B38610081F1BF /* MultiInherit */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXSourcesBuildPhase section */
+		D042D7AE2F6B38610081F1BF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		D05E9EC4282483B700F1355E /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				D05E9ECC282483B700F1355E /* main.cpp in Sources */,
+				D05E9F89282483EA00F1355E /* P-NP.c in Sources */,
+				D05E9F86282483EA00F1355E /* univaltree.c in Sources */,
+				D05E9F77282483EA00F1355E /* treeCompute.c in Sources */,
+				D042D74B283703E20037EC33 /* search.c in Sources */,
+				D05E9F57282483EA00F1355E /* procs.c in Sources */,
+				D05E9F6E282483EA00F1355E /* recursion.c in Sources */,
+				D05E9F56282483EA00F1355E /* DP.cpp in Sources */,
+				D05E9F67282483EA00F1355E /* DP.c in Sources */,
+				D00F90892A95793B005934AC /* ChkAlternateBitSet.cpp in Sources */,
+				D042D74E28382EF50037EC33 /* OrderStats.c in Sources */,
+				D05E9F85282483EA00F1355E /* string.c in Sources */,
+				D05E9F5B282483EA00F1355E /* queens.c in Sources */,
+				D05E9F58282483EA00F1355E /* quickselect.c in Sources */,
+				D0DCF1C72FC90AFE00A0E4C2 /* Queue.c in Sources */,
+				D05E9F64282483EA00F1355E /* sockets.c in Sources */,
+				D05E9F8B282483EA00F1355E /* puzzle.c in Sources */,
+				D05E9F97282483EA00F1355E /* memtracker.c in Sources */,
+				D05E9F8C282483EA00F1355E /* sort.c in Sources */,
+				D05E9F81282483EA00F1355E /* tree.c in Sources */,
+				D05E9F5F282483EA00F1355E /* trie.c in Sources */,
+				D05E9F71282483EA00F1355E /* ArrayQ.c in Sources */,
+				D05E9F83282483EA00F1355E /* dynamicprogramming.c in Sources */,
+				D05E9F69282483EA00F1355E /* ArrayMuli.c in Sources */,
+				D05E9F6A282483EA00F1355E /* dlinklist.c in Sources */,
+				D05E9F68282483EA00F1355E /* stack.c in Sources */,
+				D05E9F75282483EA00F1355E /* hash.c in Sources */,
+				D05E9F7C282483EA00F1355E /* binary.c in Sources */,
+				D05E9F60282483EA00F1355E /* HashAlgo.cpp in Sources */,
+				D05E9F7E282483EA00F1355E /* bits.c in Sources */,
+				D05E9F78282483EA00F1355E /* Hash_map.cpp in Sources */,
+				D05E9F6D282483EA00F1355E /* BST.cpp in Sources */,
+				D05E9F72282483EA00F1355E /* main.c in Sources */,
+				D05E9F8F282483EA00F1355E /* sortArray.c in Sources */,
+				D05E9F92282483EA00F1355E /* palindrom.c in Sources */,
+				D05E9F79282483EA00F1355E /* list.c in Sources */,
+				D05E9F62282483EA00F1355E /* duplicates.c in Sources */,
+				D05E9F74282483EA00F1355E /* Array.c in Sources */,
+				D0DCF1C22FC89C1600A0E4C2 /* GraphADT.c in Sources */,
+				D05E9F70282483EA00F1355E /* main copy.c in Sources */,
+				D00F8FAC2A8ACD55005934AC /* lIstUnionIntersection.c in Sources */,
+				D05E9F80282483EA00F1355E /* MiniMax.c in Sources */,
+				D05E9F5C282483EA00F1355E /* eggs.cpp in Sources */,
+				D05E9F63282483EA00F1355E /* Algos.c in Sources */,
+				D05E9F5E282483EA00F1355E /* listsum.c in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin XCBuildConfiguration section */
+		D042D7B62F6B38610081F1BF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = A6Y6Q3496T;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.7;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		D042D7B72F6B38610081F1BF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = A6Y6Q3496T;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 15.7;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
 		D05E9ECD282483B700F1355E /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -254,6 +606,15 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
+		D042D7B82F6B38610081F1BF /* Build configuration list for PBXNativeTarget "MultiInherit" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D042D7B62F6B38610081F1BF /* Debug */,
+				D042D7B72F6B38610081F1BF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 		D05E9EC3282483B700F1355E /* Build configuration list for PBXProject "Practices" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
