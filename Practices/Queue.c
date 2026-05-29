@@ -33,7 +33,7 @@ queue_t* create_queue ( int size)
 int enqueue ( item_t x, queue_t* qu)
 {
     assert(qu);
-    if (qu->front != ( (qu->rear + 2) % qu->size)) {
+    if (qu->front != ( (qu->rear + 1) % qu->size)) {
         qu->base[qu->rear] = x;
         qu->rear = ( qu->rear +1 ) % qu->size;
         return 0;
@@ -75,7 +75,7 @@ void queue_test(void)
         assert(ptrqu);
         
         int result = enqueue(111,ptrqu);
-        printf("enque result = %d\n ", result);
+        printf("enque result = %d\ when Queue lenght is = %d\n", result, i);
         remove_queue(ptrqu);
     }
 }
